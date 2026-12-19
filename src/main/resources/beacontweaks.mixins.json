@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.adubs.beacontweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BeaconMixin", "SlimeMixin"],
+  "injectors": {"defaultRequire": 1}
+}

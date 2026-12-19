@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "id": "beacontweaks-test",
+  "version": "1.0.0",
+  "entrypoints": {"fabric-gametest": ["com.adubs.beacontweaks.BeaconTests"]}
+}

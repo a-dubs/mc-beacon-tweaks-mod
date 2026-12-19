@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "beacontweaks",
+  "version": "${version}",
+  "name": "Beacon Tweaks",
+  "description": "Cap beacon beams with tinted glass and ward off slime chunk spawns with a slimeball.",
+  "authors": ["a-dubs"],
+  "environment": "*",
+  "entrypoints": {"main": ["com.adubs.beacontweaks.BeaconTweaks"]},
+  "mixins": [
+    "beacontweaks.mixins.json",
+    {"config": "beacontweaks.client.mixins.json", "environment": "client"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

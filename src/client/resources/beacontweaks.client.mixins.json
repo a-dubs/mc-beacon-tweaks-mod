@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.adubs.beacontweaks.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["RenderStateMixin", "BeaconRendererMixin"],
+  "injectors": {"defaultRequire": 1}
+}
